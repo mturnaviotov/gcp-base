@@ -80,6 +80,11 @@ resource "google_cloudbuild_trigger" "todoapp_trigger" {
   project         = var.project_id
   service_account = "projects/${var.project_id}/serviceAccounts/${data.google_project.project.number}-compute@developer.gserviceaccount.com"
 
+  ignored_files = [
+    "README*.*",
+    "gcp/**"
+  ]
+
   github {
     owner = var.github_owner
     name  = var.github_repo
