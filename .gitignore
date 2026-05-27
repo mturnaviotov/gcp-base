@@ -1,0 +1,63 @@
+# ==============================================================================
+# OS Files
+# ==============================================================================
+.DS_Store
+Thumbs.db
+
+# ==============================================================================
+# Terraform
+# ==============================================================================
+# Local .terraform path
+.terraform/
+
+# Local state files
+*.tfstate
+*.tfstate.backup
+*.tfstate.old
+*.tfstate.backup.old
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variables files
+*.tfvars
+*.tfvars.json
+
+# Ignore override files as they are highly local and customized
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Include override files for maintainability if needed (standard recommendation is to ignore)
+# !override.tf
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# ==============================================================================
+# VS Code
+# ==============================================================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/code-snippets
+*.code-workspace
+
+# Local history
+.history/
+
+# ==============================================================================
+# Gemini / Antigravity / AI Agent files
+# ==============================================================================
+.gemini/
+.antigravity/
+.system_generated/
+scratch/
+walkthrough.md
+implementation_plan.md
+task.md
